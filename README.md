@@ -16,6 +16,7 @@ Table of the year and the language I used for that said year.
 | 2023 | C & Python3 | 
 | 2024 | Java        |
 | 2025 | Python3     |
+| 2026 | C#          |
 
 ## Setup
 
