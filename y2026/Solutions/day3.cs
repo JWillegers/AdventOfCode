@@ -16,12 +16,12 @@ namespace y2026
         {
             int squares = 0;
             int rowLimit = instructions.Length;
-            for (int row = 0; row < rowLimit; row++) 
+            for (int row = 0; row < rowLimit; row++)
             {
                 int colLimit = instructions[row].Length;
                 for (int col = 0; col < colLimit; col++)
                 {
-                    
+
                     if (instructions[row][col] == '.') continue;
 
                     for (int i = 1; i < instructions.Length; i++)
@@ -31,7 +31,7 @@ namespace y2026
                             if (row + i >= instructions.Length) break;
                             if (col + i >= instructions[row].Length) break;
                             squares += Part1(instructions, row, col, i);
-                        } 
+                        }
                         else
                         {
                             squares += Part2(instructions, row, rowLimit, col, colLimit, i);
@@ -56,20 +56,20 @@ namespace y2026
             int squares = 0;
             for (int offset = 0; offset < i; offset++)
             {
-                if (row + offset >= rowLimit || 
-                    row + i - offset < 0 || 
+                if (row + offset >= rowLimit ||
+                    row + i - offset < 0 ||
                     row + i - offset >= rowLimit ||
                     row + i >= rowLimit ||
                     col - offset < 0 ||
                     col + i - offset >= colLimit ||
-                    col + i - 2 * offset < 0 || 
+                    col + i - 2 * offset < 0 ||
                     col + i - 2 * offset >= colLimit
                     ) continue;
                 bool topright = instructions[row + offset][col + i - offset] == '#';
                 bool bottomleft = instructions[row + i - offset][col - offset] == '#';
                 bool bottomright = instructions[row + i][col + i - 2 * offset] == '#';
 
-                if (topright && bottomleft && bottomright) squares++;                            
+                if (topright && bottomleft && bottomright) squares++;
             }
             return squares;
         }
