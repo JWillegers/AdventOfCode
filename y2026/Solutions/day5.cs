@@ -1,7 +1,7 @@
 namespace y2026
 {
 
-    public static class Day2
+    public static class Day5
     {
 
         public static void Main(string[] args)

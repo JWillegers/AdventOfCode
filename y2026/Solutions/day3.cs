@@ -1,5 +1,3 @@
-using System.Reflection.Metadata;
-
 namespace y2026
 {
 
